@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flipkart Clone</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f1f3f6;
+}
+
+/* Navbar */
+
+.navbar{
+    background:#2874f0;
+    height:60px;
+    display:flex;
+    align-items:center;
+    justify-content:space-around;
+    color:white;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+.search-box{
+    width:500px;
+    padding:10px;
+    border:none;
+    border-radius:3px;
+}
+
+.login-btn{
+    background:white;
+    color:#2874f0;
+    border:none;
+    padding:8px 20px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+/* Categories */
+
+.categories{
+    background:white;
+    display:flex;
+    justify-content:space-around;
+    padding:15px;
+    margin-top:5px;
+}
+
+.category{
+    text-align:center;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+/* Banner */
+
+.banner{
+    margin-top:10px;
+}
+
+.banner img{
+    width:100%;
+    height:280px;
+}
+
+/* Product Section */
+
+.section-title{
+    margin:20px;
+    font-size:24px;
+}
+
+.products{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.card{
+    width:250px;
+    background:white;
+    margin:15px;
+    padding:15px;
+    border-radius:8px;
+    box-shadow:0px 2px 5px rgba(0,0,0,0.2);
+    text-align:center;
+}
+
+.card img{
+    width:180px;
+    height:180px;
+}
+
+.card h3{
+    margin-top:10px;
+}
+
+.price{
+    color:green;
+    font-size:20px;
+    margin-top:10px;
+    font-weight:bold;
+}
+
+.add-btn{
+    width:100%;
+    margin-top:10px;
+    padding:10px;
+    background:#ff9f00;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+.add-btn:hover{
+    background:#fb641b;
+}
+
+/* Footer */
+
+.footer{
+    background:#172337;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<div class="navbar">
+    <div class="logo">Flipkart</div>
+
+    <input type="text"
+           class="search-box"
+           placeholder="Search for Products, Brands and More">
+
+    <button class="login-btn"
+            onclick="window.location.href='login.html'">
+        Login
+    </button>
+</div>
+
+<!-- Categories -->
+
+<div class="categories">
+    <div class="category">Mobiles</div>
+    <div class="category">Fashion</div>
+    <div class="category">Electronics</div>
+    <div class="category">Home</div>
+    <div class="category">Appliances</div>
+    <div class="category">Travel</div>
+    <div class="category">Beauty</div>
+</div>
+
+<!-- Banner -->
+
+<div class="banner">
+    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=1200"
+         alt="Banner">
+</div>
+
+<!-- Products -->
+
+<h2 class="section-title">Best Deals</h2>
+
+<div class="products">
+
+    <div class="card">
+        <img src="https://via.placeholder.com/180">
+        <h3>iPhone 15</h3>
+        <p class="price">₹79,999</p>
+        <button class="add-btn">Add To Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="https://via.placeholder.com/180">
+        <h3>Samsung Galaxy S25</h3>
+        <p class="price">₹69,999</p>
+        <button class="add-btn">Add To Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="https://via.placeholder.com/180">
+        <h3>Dell Laptop</h3>
+        <p class="price">₹55,000</p>
+        <button class="add-btn">Add To Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="https://via.placeholder.com/180">
+        <h3>Smart Watch</h3>
+        <p class="price">₹2,999</p>
+        <button class="add-btn">Add To Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="https://via.placeholder.com/180">
+        <h3>Bluetooth Headset</h3>
+        <p class="price">₹1,499</p>
+        <button class="add-btn">Add To Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="https://via.placeholder.com/180">
+        <h3>LED TV</h3>
+        <p class="price">₹29,999</p>
+        <button class="add-btn">Add To Cart</button>
+    </div>
+
+</div>
+
+<!-- Footer -->
+
+<div class="footer">
+    <p>© 2026 Flipkart Clone | Full Stack Java Project</p>
+</div>
+
+</body>
+</html>
